@@ -1,0 +1,9 @@
+UPLOAD NOTE
+
+This archive contains the revised project source and Vercel configuration.
+The original source ZIP did not contain best_malaria_model.tflite. The existing GitHub
+repository already has that model file; KEEP it in the repository root when uploading
+these files. Do not delete it or replace it with best_malaria_model.keras.
+
+Upload/extract the contents into the existing repository (overlay), preserving the
+existing best_malaria_model.tflite at the repository root.
